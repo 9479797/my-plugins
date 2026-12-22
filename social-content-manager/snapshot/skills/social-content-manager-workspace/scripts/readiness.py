@@ -31,7 +31,7 @@ def validate(rows):
                 dt=datetime.fromisoformat(r["scheduled_at"])
                 if dt.utcoffset() is None: raise ValueError()
             except (TypeError,ValueError): errors.append("invalid_datetime")
-        if norm(r.get("publication_status")) in {"опубликовано","published","отменено","cancelled"}: errors.append("already_final")
+        if norm(r.get("publication_status")) in {"опубликовано","опубликована","опубликован","published","отменено","отменена","отменён","отменен","cancelled","canceled"}: errors.append("already_final")
         out.append({"publication_id":r.get("publication_id"),"ready":not errors,"errors":errors})
     return out
 if __name__=="__main__":
