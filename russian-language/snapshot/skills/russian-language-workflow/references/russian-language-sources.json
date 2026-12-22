@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "skills": [
+    {
+      "name": "ru-text",
+      "source": "https://github.com/talkstream/ru-text",
+      "source_path": "skills/ru-text",
+      "imported_tree_sha": "316382df32121187bef130084aea6503adba72f0"
+    },
+    {
+      "name": "great-russian",
+      "source": "https://github.com/frolin/great-russian-skill",
+      "source_path": "SKILL.md + references/",
+      "imported_tree_sha": "afa1e90bd00f425aed8a42b8a26812852c1356dd"
+    },
+    {
+      "name": "chukovsky",
+      "source": "https://github.com/beaverbeard/chukovsky",
+      "source_path": ".claude/skills/chukovsky",
+      "imported_tree_sha": "3dfcc8f96b8353538e7a6c8f894ff55eafaf3643"
+    },
+    {
+      "name": "ruts",
+      "source": "https://github.com/SergeyShk/ruTS-mcp",
+      "source_path": "plugins/ruts/skills/ruts",
+      "imported_tree_sha": "945fd094fccf2c28e4b18b199e1f1718d9d57e30"
+    }
+  ]
+}

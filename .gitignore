@@ -1,0 +1,15 @@
+# Local secrets and work data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+private/
+private-config/
+workspace-data/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

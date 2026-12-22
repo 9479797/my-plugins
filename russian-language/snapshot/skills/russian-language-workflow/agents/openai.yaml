@@ -1,0 +1,5 @@
+interface:
+  display_name: "Русский язык"
+  short_description: "Языковая работа по запросу"
+policy:
+  allow_implicit_invocation: false
